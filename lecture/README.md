@@ -8,6 +8,8 @@
 * 예스24: https://bit.ly/4cSS6BY
 * 알라딘: https://bit.ly/4cMJ0GT
 
+* 참고: https://wikidocs.net/book/13312
+
 ------------
 ![i9791191905809.jpg](i9791191905809.jpg)
 
